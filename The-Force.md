@@ -1,7 +1,7 @@
 The force can be obtained from a full holocron. Using force powers increases the players force level over time. Entities can also be given the force by left-clicking them with a full holocron.
 
 
-Using force powers requires stamina which regenerates over time.
+Using force powers requires stamina which regenerates over time. By default the keybind for using a force power is F. R is used to cycle forward to the next ability and shift+R cycles back.
 
 
 Abilities:

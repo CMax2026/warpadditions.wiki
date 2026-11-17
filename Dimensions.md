@@ -37,6 +37,9 @@ Risa: A pleasant world visited by many species for vacations.
 M Class 1-30: 30 Earth-like worlds scattered throughout the galaxy. Some are uninhabited and only contain animal life while others are inhabited by various humanoid species.
 
 
+K Class 1-30: 30 barren worlds mostly covered by stone with little to no flora and no fauna.
+
+
 E Class 1-30: 30 Magma covered worlds not suited for humanoid life.
 
 

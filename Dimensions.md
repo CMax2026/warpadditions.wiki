@@ -32,3 +32,18 @@ Ekos: Another Earth-like world that has been contaminated by Fascism. Nazi's occ
 
 
 Risa: A pleasant world visited by many species for vacations.
+
+
+M Class 1-30: 30 Earth-like worlds scattered throughout the galaxy. Some are uninhabited and only contain animal life while others are inhabited by various humanoid species.
+
+
+E Class 1-30: 30 Magma covered worlds not suited for humanoid life.
+
+
+H Class 1-30: 30 desert worlds suitable for human life with some adjustment. Sith temples can be found here.
+
+
+O Class 1-30: 30 ocean worlds with little to no land. Most contain ocean life like squids, giant squids, and guardians. A few are inhabited by an aquatic humanoid species that can breath and travel underwater.
+
+
+L Class 1-30: 30 Earth-like worlds that are mostly devoid of life. Most have high chemical levels which cause a permanent slowness/weakness unless wearing warp armour or under the effects of compound L. 
